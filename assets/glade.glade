@@ -1,0 +1,3833 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Generated with glade 3.40.0 -->
+<interface>
+  <requires lib="gtk+" version="3.24"/>
+  <object class="GtkAdjustment" id="adjustment1">
+    <property name="upper">2147483648</property>
+    <property name="step-increment">1</property>
+    <property name="page-increment">10</property>
+  </object>
+  <object class="GtkFixed" id="calendar_fixed">
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <child>
+      <!-- n-columns=7 n-rows=7 -->
+      <object class="GtkGrid" id="base">
+        <property name="width-request">100</property>
+        <property name="height-request">80</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <child>
+          <object class="GtkButton" id="r1c2">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r1c3">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r1c4">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r1c5">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">4</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r1c6">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">5</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r1c7">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">6</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r2c1">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r2c2">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r2c3">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r2c4">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r2c5">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">4</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r2c6">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">5</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r2c7">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">6</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r3c1">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r3c2">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r3c3">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r3c4">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r3c5">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">4</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r3c6">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">5</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r3c7">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">6</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r4c1">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r4c2">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r4c4">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r4c3">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r4c5">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">4</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r5c6">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">5</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r6c7">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">6</property>
+            <property name="top-attach">6</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r4c7">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">6</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r4c6">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">5</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r5c7">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">6</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r5c4">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r5c5">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">4</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r5c3">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r5c2">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r5c1">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r6c4">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">6</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r6c6">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">5</property>
+            <property name="top-attach">6</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r6c5">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">4</property>
+            <property name="top-attach">6</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkLabel" id="sun">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="label" translatable="yes">SUN</property>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkLabel" id="mon">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="label" translatable="yes">MON</property>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkLabel" id="tue">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="label" translatable="yes">TUE</property>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkLabel" id="wed">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="label" translatable="yes">WED</property>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkLabel" id="thu">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="label" translatable="yes">THU</property>
+          </object>
+          <packing>
+            <property name="left-attach">4</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkLabel" id="fri">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="label" translatable="yes">FRI</property>
+          </object>
+          <packing>
+            <property name="left-attach">5</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkLabel" id="sat">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="label" translatable="yes">SAT</property>
+          </object>
+          <packing>
+            <property name="left-attach">6</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r1c1">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r6c3">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">6</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r6c2">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">6</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="r6c1">
+            <property name="label" translatable="yes">button</property>
+            <property name="width-request">100</property>
+            <property name="height-request">100</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="functionSet" swapped="no"/>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">6</property>
+          </packing>
+        </child>
+      </object>
+      <packing>
+        <property name="x">10</property>
+        <property name="y">90</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkComboBoxText" id="month_name">
+        <property name="width-request">150</property>
+        <property name="height-request">70</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <items>
+          <item translatable="yes">January</item>
+          <item translatable="yes">February</item>
+          <item translatable="yes">March</item>
+          <item translatable="yes">April</item>
+          <item translatable="yes">May</item>
+          <item translatable="yes">June</item>
+          <item translatable="yes">July</item>
+          <item translatable="yes">August</item>
+          <item translatable="yes">September</item>
+          <item translatable="yes">October</item>
+          <item translatable="yes">November</item>
+          <item translatable="yes">December</item>
+        </items>
+        <signal name="changed" handler="getMonth" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">375</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkSpinButton" id="year_name">
+        <property name="width-request">100</property>
+        <property name="height-request">70</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="adjustment">adjustment1</property>
+        <signal name="value-changed" handler="getYear" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">556</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel" id="currentDateDisplay">
+        <property name="width-request">270</property>
+        <property name="height-request">60</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="label" translatable="yes">label</property>
+      </object>
+      <packing>
+        <property name="x">720</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="edit/save_button">
+        <property name="label" translatable="yes">button</property>
+        <property name="width-request">270</property>
+        <property name="height-request">60</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="editContent" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">720</property>
+        <property name="y">650</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkEntry" id="dateContents">
+        <property name="name">dateContents</property>
+        <property name="width-request">270</property>
+        <property name="height-request">560</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+      </object>
+      <packing>
+        <property name="x">720</property>
+        <property name="y">80</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="calendar_home_button">
+        <property name="width-request">150</property>
+        <property name="height-request">70</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_calendar_home_button_clicked" swapped="no"/>
+        <child>
+          <object class="GtkImage">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="pixel-size">30</property>
+            <property name="icon-name">go-home</property>
+          </object>
+        </child>
+      </object>
+      <packing>
+        <property name="x">46</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+  </object>
+  <object class="GtkAdjustment" id="alarm_adjustment1">
+    <property name="upper">12</property>
+    <property name="step-increment">1</property>
+    <property name="page-increment">10</property>
+  </object>
+  <object class="GtkAdjustment" id="alarm_adjustment2">
+    <property name="upper">60</property>
+    <property name="step-increment">1</property>
+    <property name="page-increment">10</property>
+  </object>
+  <object class="GtkFixed" id="clock_custom_fixed">
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <child>
+      <object class="GtkButton" id="clock_custom_back_button">
+        <property name="label" translatable="yes">CLOCK</property>
+        <property name="width-request">129</property>
+        <property name="height-request">49</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_clock_custom_back_button_clicked" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">7</property>
+        <property name="y">11</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="final_button">
+        <property name="label" translatable="yes">CUSTOM - SET</property>
+        <property name="width-request">145</property>
+        <property name="height-request">64</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_final_button_clicked" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">281</property>
+        <property name="y">12</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkSpinButton" id="hour_spin">
+        <property name="width-request">100</property>
+        <property name="height-request">53</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="input-purpose">digits</property>
+        <property name="adjustment">alarm_adjustment1</property>
+        <property name="climb-rate">1</property>
+        <property name="value">1</property>
+        <signal name="change-value" handler="on_hour_spin_change_value" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">10</property>
+        <property name="y">114</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkSpinButton" id="minute_spin">
+        <property name="width-request">100</property>
+        <property name="height-request">53</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="input-purpose">digits</property>
+        <property name="adjustment">alarm_adjustment2</property>
+        <property name="climb-rate">1.0000000002235174</property>
+        <signal name="change-value" handler="on_minute_spin_change_value" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">142</property>
+        <property name="y">115</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkComboBoxText" id="DAY">
+        <property name="width-request">372</property>
+        <property name="height-request">44</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <items>
+          <item translatable="yes">Monday</item>
+          <item translatable="yes">Tuesday</item>
+          <item translatable="yes">Wednesday</item>
+          <item translatable="yes">Thrusday</item>
+          <item translatable="yes">Friday</item>
+          <item translatable="yes">Saturday</item>
+          <item translatable="yes">Sunday</item>
+        </items>
+        <signal name="changed" handler="on_combo_box_changed" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">13</property>
+        <property name="y">220</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkComboBoxText" id="am_pm">
+        <property name="width-request">107</property>
+        <property name="height-request">51</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <items>
+          <item translatable="yes">AM</item>
+          <item translatable="yes">PM</item>
+        </items>
+        <signal name="changed" handler="on_am_pm_changed" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">276</property>
+        <property name="y">115</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="vibration_button">
+        <property name="label" translatable="yes">Vibration Mode</property>
+        <property name="width-request">217</property>
+        <property name="height-request">58</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+      </object>
+      <packing>
+        <property name="x">16</property>
+        <property name="y">290</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkSwitch" id="vibration_switch">
+        <property name="width-request">106</property>
+        <property name="height-request">55</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+      </object>
+      <packing>
+        <property name="x">261</property>
+        <property name="y">290</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkImage" id="hour_tag">
+        <property name="width-request">36</property>
+        <property name="height-request">31</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="stock">gtk-sort-descending</property>
+      </object>
+      <packing>
+        <property name="x">14</property>
+        <property name="y">174</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel" id="minutes_label">
+        <property name="width-request">69</property>
+        <property name="height-request">33</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="label" translatable="yes">Minutes</property>
+      </object>
+      <packing>
+        <property name="x">189</property>
+        <property name="y">173</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkImage" id="minute_tag">
+        <property name="width-request">29</property>
+        <property name="height-request">28</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="stock">gtk-sort-descending</property>
+      </object>
+      <packing>
+        <property name="x">149</property>
+        <property name="y">175</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel" id="hour_label">
+        <property name="width-request">70</property>
+        <property name="height-request">32</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="label" translatable="yes">Hour</property>
+      </object>
+      <packing>
+        <property name="x">53</property>
+        <property name="y">173</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="alarm_sound_button">
+        <property name="label" translatable="yes">Alarm Sound</property>
+        <property name="width-request">293</property>
+        <property name="height-request">45</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+      </object>
+      <packing>
+        <property name="x">19</property>
+        <property name="y">380</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkImage" id="alarm_tag">
+        <property name="width-request">60</property>
+        <property name="height-request">42</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="stock">gtk-undo</property>
+      </object>
+      <packing>
+        <property name="x">315</property>
+        <property name="y">382</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkComboBoxText" id="alarm_sound_list">
+        <property name="width-request">357</property>
+        <property name="height-request">56</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <items>
+          <item translatable="yes">Music1</item>
+          <item translatable="yes">Music2</item>
+          <item translatable="yes">Music3</item>
+        </items>
+      </object>
+      <packing>
+        <property name="x">8</property>
+        <property name="y">453</property>
+      </packing>
+    </child>
+  </object>
+  <object class="GtkFixed" id="calculator_normal_fixed">
+    <property name="width-request">1000</property>
+    <property name="height-request">800</property>
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <child>
+      <object class="GtkLabel" id="calculator_expression_label">
+        <property name="width-request">825</property>
+        <property name="height-request">100</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="selectable">True</property>
+        <property name="xalign">0.99000000953674316</property>
+        <attributes>
+          <attribute name="font-desc" value="Arial Bold 50"/>
+        </attributes>
+      </object>
+      <packing>
+        <property name="x">125</property>
+        <property name="y">50</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkEntry" id="calculator_normal_entry">
+        <property name="width-request">825</property>
+        <property name="height-request">100</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="has-focus">True</property>
+        <property name="xalign">1</property>
+      </object>
+      <packing>
+        <property name="x">125</property>
+        <property name="y">160</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="calculator_normal_home_button">
+        <property name="width-request">40</property>
+        <property name="height-request">40</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="focus-on-click">False</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_calculator_home_button_clicked" swapped="no"/>
+        <child>
+          <object class="GtkImage">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="stock">gtk-home</property>
+          </object>
+        </child>
+      </object>
+      <packing>
+        <property name="x">10</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+    <child>
+      <!-- n-columns=4 n-rows=6 -->
+      <object class="GtkGrid">
+        <property name="width-request">100</property>
+        <property name="height-request">80</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="margin-bottom">55</property>
+        <property name="row-spacing">2</property>
+        <property name="column-spacing">2</property>
+        <child>
+          <object class="GtkButton" id="calculator_button_21">
+            <property name="width-request">243</property>
+            <property name="height-request">85</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">x²</property>
+                <attributes>
+                  <attribute name="font-desc" value="Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_22">
+            <property name="width-request">243</property>
+            <property name="height-request">87</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">√x</property>
+                <attributes>
+                  <attribute name="font-desc" value="Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_23">
+            <property name="width-request">243</property>
+            <property name="height-request">87</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">Clear</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_24">
+            <property name="width-request">243</property>
+            <property name="height-request">87</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkImage">
+                <property name="width-request">80</property>
+                <property name="height-request">54</property>
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="icon-name">edit-delete</property>
+                <property name="icon_size">6</property>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_1">
+            <property name="width-request">243</property>
+            <property name="height-request">85</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">π</property>
+                <attributes>
+                  <attribute name="font-desc" value="NSimSun 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_18">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">e</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_19">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">ln(x)</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_20">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">/</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_13">
+            <property name="width-request">243</property>
+            <property name="height-request">85</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">7</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_14">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">8</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_15">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">9</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_16">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">x</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_12">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">-</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_11">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">6</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_10">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">5</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_9">
+            <property name="width-request">243</property>
+            <property name="height-request">85</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">4</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_5">
+            <property name="height-request">85</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">1</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_6">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">2</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_7">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">3</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_8">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">+</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_17">
+            <property name="height-request">85</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">|x|</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_2">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">0</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_3">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">.</property>
+                <attributes>
+                  <attribute name="font-desc" value="Serif Bold 31"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator_button_4">
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">=</property>
+                <attributes>
+                  <attribute name="font-desc" value="Microsoft Sans Serif 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+      </object>
+      <packing>
+        <property name="x">11</property>
+        <property name="y">275</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="normal_mode">
+        <property name="label" translatable="yes">Normal Mode</property>
+        <property name="width-request">100</property>
+        <property name="height-request">40</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="focus-on-click">False</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_normal_mode_clicked" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">60</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+  </object>
+  <object class="GtkFixed" id="calculator_scientific_fixed">
+    <property name="width-request">1000</property>
+    <property name="height-request">800</property>
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <child>
+      <object class="GtkEntry" id="calculator_scientific_entry">
+        <property name="width-request">825</property>
+        <property name="height-request">100</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="xalign">1</property>
+      </object>
+      <packing>
+        <property name="x">125</property>
+        <property name="y">160</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel" id="calculator_expression_label_2">
+        <property name="width-request">825</property>
+        <property name="height-request">100</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <attributes>
+          <attribute name="font-desc" value="Arial Bold 50"/>
+        </attributes>
+      </object>
+      <packing>
+        <property name="x">125</property>
+        <property name="y">50</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="calculator_scientific_home_button">
+        <property name="width-request">40</property>
+        <property name="height-request">40</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="focus-on-click">False</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_calculator_home_button_clicked" swapped="no"/>
+        <child>
+          <object class="GtkImage">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="stock">gtk-home</property>
+          </object>
+        </child>
+      </object>
+      <packing>
+        <property name="x">10</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="scientific_mode">
+        <property name="label" translatable="yes">Scientific Mode</property>
+        <property name="width-request">100</property>
+        <property name="height-request">40</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="focus-on-click">False</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_scientific_mode_clicked" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">60</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+    <child>
+      <!-- n-columns=5 n-rows=7 -->
+      <object class="GtkGrid">
+        <property name="width-request">100</property>
+        <property name="height-request">80</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="row-spacing">2</property>
+        <property name="column-spacing">2</property>
+        <child>
+          <object class="GtkButton" id="calculator2_button_31">
+            <property name="width-request">197</property>
+            <property name="height-request">73</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">Inv</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_32">
+            <property name="width-request">194</property>
+            <property name="height-request">73</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">e^x</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_33">
+            <property name="width-request">194</property>
+            <property name="height-request">73</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">2^x</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_34">
+            <property name="width-request">194</property>
+            <property name="height-request">73</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">Clear</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_35">
+            <property name="width-request">194</property>
+            <property name="height-request">73</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkImage">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="icon-name">edit-delete</property>
+                <property name="icon_size">6</property>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">4</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_26">
+            <property name="width-request">0</property>
+            <property name="height-request">73</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">Sin()</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_27">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">x²</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_28">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">√x</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_29">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">log(x)</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_30">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">1/x</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">4</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_21">
+            <property name="height-request">73</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">Cos()</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_22">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">π</property>
+                <attributes>
+                  <attribute name="font-desc" value="NSimSun 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_23">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">e</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_24">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">ln(x)</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_25">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">/</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">4</property>
+            <property name="top-attach">2</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_16">
+            <property name="height-request">73</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">Tan()</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_17">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">7</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_18">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">8</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_19">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">9</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_20">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">x</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">4</property>
+            <property name="top-attach">3</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_11">
+            <property name="height-request">73</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">Sec()</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_12">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">4</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_13">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">5</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_14">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">6</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_15">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">-</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">4</property>
+            <property name="top-attach">4</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_6">
+            <property name="height-request">73</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">Cot()</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_7">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">1</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_8">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">2</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_9">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">3</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_10">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">+</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">4</property>
+            <property name="top-attach">5</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_1">
+            <property name="height-request">73</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">Cosec()</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">6</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_2">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">|x|</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">6</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_3">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">0</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">6</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_4">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">.</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 24"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">3</property>
+            <property name="top-attach">6</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="calculator2_button_5">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="focus-on-click">False</property>
+            <property name="receives-default">True</property>
+            <child>
+              <object class="GtkLabel">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="label" translatable="yes">=</property>
+                <attributes>
+                  <attribute name="font-desc" value="Sans-Serif Bold 20"/>
+                </attributes>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">4</property>
+            <property name="top-attach">6</property>
+          </packing>
+        </child>
+      </object>
+      <packing>
+        <property name="x">11</property>
+        <property name="y">273</property>
+      </packing>
+    </child>
+  </object>
+  <object class="GtkFixed" id="camera_images_fixed">
+    <property name="width-request">1000</property>
+    <property name="height-request">800</property>
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <child>
+      <!-- n-columns=5 n-rows=20 -->
+      <object class="GtkGrid" id="camera_images_grid">
+        <property name="width-request">100</property>
+        <property name="height-request">80</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="row-spacing">10</property>
+        <property name="column-spacing">10</property>
+        <property name="row-homogeneous">True</property>
+        <property name="column-homogeneous">True</property>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+      </object>
+      <packing>
+        <property name="x">20</property>
+        <property name="y">50</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="camera_images_back_button">
+        <property name="label" translatable="yes">Back</property>
+        <property name="width-request">50</property>
+        <property name="height-request">34</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_camera_images_back_button_clicked" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">20</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="camera_images_home_button">
+        <property name="width-request">20</property>
+        <property name="height-request">20</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_camera_images_home_button_clicked" swapped="no"/>
+        <child>
+          <object class="GtkImage" id="home_butto">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="stock">gtk-home</property>
+          </object>
+        </child>
+      </object>
+      <packing>
+        <property name="x">110</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel" id="no_of_camera_images_label">
+        <property name="width-request">100</property>
+        <property name="height-request">34</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="label" translatable="yes">x images</property>
+        <attributes>
+          <attribute name="font-desc" value="Sans 13"/>
+        </attributes>
+      </object>
+      <packing>
+        <property name="x">876</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+  </object>
+  <object class="GtkScrolledWindow" id="camera_images_scrolled_window">
+    <property name="visible">True</property>
+    <property name="can-focus">True</property>
+    <property name="shadow-type">in</property>
+    <child>
+      <placeholder/>
+    </child>
+  </object>
+  <object class="GtkFixed" id="clock_menu_fixed">
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <child>
+      <object class="GtkSwitch" id="alarm_switch1">
+        <property name="width-request">95</property>
+        <property name="height-request">64</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <signal name="state-set" handler="on_alarm_switch1_state_set" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">259</property>
+        <property name="y">92</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="time_1_set_button">
+        <property name="label" translatable="yes">6 : 00  AM</property>
+        <property name="width-request">150</property>
+        <property name="height-request">69</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+      </object>
+      <packing>
+        <property name="x">39</property>
+        <property name="y">90</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="time_2_set_button">
+        <property name="label" translatable="yes">6 : 45  AM</property>
+        <property name="width-request">150</property>
+        <property name="height-request">71</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+      </object>
+      <packing>
+        <property name="x">39</property>
+        <property name="y">218</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkSwitch" id="alarm_switch2">
+        <property name="name">switch2</property>
+        <property name="width-request">100</property>
+        <property name="height-request">68</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <signal name="state-set" handler="on_alarm_switch2_state_set" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">256</property>
+        <property name="y">219</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="time_3_set_button">
+        <property name="label" translatable="yes">7 : 15  AM</property>
+        <property name="width-request">150</property>
+        <property name="height-request">71</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+      </object>
+      <packing>
+        <property name="x">39</property>
+        <property name="y">361</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkSwitch" id="alarm_switch3">
+        <property name="name">switch3</property>
+        <property name="width-request">100</property>
+        <property name="height-request">68</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <signal name="state-set" handler="on_alarm_switch3_state_set" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">256</property>
+        <property name="y">360</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel" id="clock_label">
+        <property name="width-request">100</property>
+        <property name="height-request">41</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="label" translatable="yes">CLOCK</property>
+        <attributes>
+          <attribute name="style" value="italic"/>
+        </attributes>
+      </object>
+      <packing>
+        <property name="x">138</property>
+        <property name="y">13</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton">
+        <property name="label" translatable="yes">Press Done to set Alarm</property>
+        <property name="width-request">315</property>
+        <property name="height-request">47</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+      </object>
+      <packing>
+        <property name="x">41</property>
+        <property name="y">474</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="alarm_Done_button">
+        <property name="label" translatable="yes">Done</property>
+        <property name="width-request">89</property>
+        <property name="height-request">54</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_alarm_Done_button_clicked" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">289</property>
+        <property name="y">11</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="clock_menu_fixed_back">
+        <property name="label" translatable="yes">back</property>
+        <property name="width-request">90</property>
+        <property name="height-request">56</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_clock_menu_fixed_back_clicked" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">11</property>
+        <property name="y">11</property>
+      </packing>
+    </child>
+  </object>
+  <object class="GtkFixed" id="gallery_menu_fixed">
+    <property name="name">Gallery_menu_background</property>
+    <property name="width-request">1000</property>
+    <property name="height-request">800</property>
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <property name="has-tooltip">True</property>
+    <child>
+      <object class="GtkOverlay">
+        <property name="width-request">100</property>
+        <property name="height-request">80</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <child>
+          <object class="GtkImage" id="gallery_menu_background">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="stock">gtk-missing-image</property>
+          </object>
+          <packing>
+            <property name="index">-1</property>
+          </packing>
+        </child>
+      </object>
+    </child>
+    <child>
+      <object class="GtkButton" id="camera_images_button">
+        <property name="width-request">250</property>
+        <property name="height-request">250</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_camera_images_button_clicked" swapped="no"/>
+        <child>
+          <object class="GtkImage" id="camera_icon">
+            <property name="width-request">200</property>
+            <property name="height-request">250</property>
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="margin-left">1</property>
+            <property name="pixel-size">0</property>
+            <property name="icon-name">folder</property>
+          </object>
+        </child>
+      </object>
+      <packing>
+        <property name="x">100</property>
+        <property name="y">100</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="gallery_menu_back_button">
+        <property name="label" translatable="yes">Back</property>
+        <property name="width-request">50</property>
+        <property name="height-request">34</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_gallery_menu_back_button_clicked" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">20</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="gallery_menu_home_button">
+        <property name="width-request">34</property>
+        <property name="height-request">34</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_gallery_menu_home_button_clicked" swapped="no"/>
+        <child>
+          <object class="GtkImage">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="stock">gtk-home</property>
+          </object>
+        </child>
+      </object>
+      <packing>
+        <property name="x">100</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+  </object>
+  <object class="GtkFixed" id="homepage_fixed">
+    <property name="width-request">1000</property>
+    <property name="height-request">800</property>
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <child>
+      <object class="GtkOverlay">
+        <property name="width-request">100</property>
+        <property name="height-request">80</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <child>
+          <object class="GtkImage" id="homepage_wallpaper">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="stock">gtk-fullscreen</property>
+          </object>
+          <packing>
+            <property name="index">-1</property>
+          </packing>
+        </child>
+      </object>
+    </child>
+    <child>
+      <!-- n-columns=3 n-rows=3 -->
+      <object class="GtkGrid" id="icon_grid">
+        <property name="width-request">170</property>
+        <property name="height-request">80</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="row-spacing">75</property>
+        <property name="column-spacing">75</property>
+        <child>
+          <object class="GtkButton" id="icon_button1">
+            <property name="width-request">124</property>
+            <property name="height-request">124</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">False</property>
+            <signal name="clicked" handler="on_icon_button1_clicked" swapped="no"/>
+            <child>
+              <object class="GtkImage" id="icon_button1_image">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="pixel-size">104</property>
+                <property name="icon-name">audio-x-generic</property>
+                <property name="icon_size">6</property>
+              </object>
+            </child>
+            <style>
+              <class name="icon_button"/>
+            </style>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="icon_button2">
+            <property name="width-request">124</property>
+            <property name="height-request">124</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">False</property>
+            <property name="hexpand">False</property>
+            <property name="vexpand">False</property>
+            <signal name="clicked" handler="on_icon_button2_clicked" swapped="no"/>
+            <child>
+              <object class="GtkImage" id="icon_button2_image">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="pixel-size">104</property>
+                <property name="icon-name">image-x-generic</property>
+                <property name="icon_size">6</property>
+              </object>
+            </child>
+            <style>
+              <class name="icon_button"/>
+            </style>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="icon_button3">
+            <property name="width-request">124</property>
+            <property name="height-request">124</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">False</property>
+            <property name="hexpand">False</property>
+            <property name="vexpand">False</property>
+            <signal name="clicked" handler="on_icon_button3_clicked" swapped="no"/>
+            <child>
+              <object class="GtkImage" id="icon_button3_image">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="pixel-size">104</property>
+                <property name="icon-name">edit-select-all</property>
+                <property name="icon_size">6</property>
+              </object>
+            </child>
+            <style>
+              <class name="icon_button"/>
+            </style>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="icon_button4">
+            <property name="width-request">124</property>
+            <property name="height-request">124</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">False</property>
+            <property name="hexpand">False</property>
+            <property name="vexpand">False</property>
+            <signal name="clicked" handler="on_icon_button4_clicked" swapped="no"/>
+            <child>
+              <object class="GtkImage" id="icon_button4_image">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="pixel-size">104</property>
+                <property name="icon-name">printer</property>
+                <property name="icon_size">6</property>
+              </object>
+            </child>
+            <style>
+              <class name="icon_button"/>
+            </style>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="icon_button5">
+            <property name="width-request">124</property>
+            <property name="height-request">124</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">False</property>
+            <property name="hexpand">False</property>
+            <property name="vexpand">False</property>
+            <signal name="clicked" handler="on_icon_button5_clicked" swapped="no"/>
+            <child>
+              <object class="GtkImage" id="icon_button5_image">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="pixel-size">104</property>
+                <property name="icon-name">media-tape</property>
+                <property name="icon_size">6</property>
+              </object>
+            </child>
+            <style>
+              <class name="icon_button"/>
+            </style>
+          </object>
+          <packing>
+            <property name="left-attach">1</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="icon_button6">
+            <property name="width-request">124</property>
+            <property name="height-request">124</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">False</property>
+            <property name="hexpand">False</property>
+            <property name="vexpand">False</property>
+            <signal name="clicked" handler="on_icon_button6_clicked" swapped="no"/>
+            <child>
+              <object class="GtkImage" id="icon_button6_image">
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="pixel-size">104</property>
+                <property name="icon-name">multimedia-player</property>
+                <property name="icon_size">6</property>
+              </object>
+            </child>
+            <style>
+              <class name="icon_button"/>
+            </style>
+          </object>
+          <packing>
+            <property name="left-attach">2</property>
+            <property name="top-attach">1</property>
+          </packing>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+      </object>
+      <packing>
+        <property name="x">239</property>
+        <property name="y">375</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel" id="main_time_label">
+        <property name="width-request">350</property>
+        <property name="height-request">80</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="label" translatable="yes">XX:XX:XX XX</property>
+        <property name="justify">center</property>
+        <attributes>
+          <attribute name="font-desc" value="Sans Bold 32"/>
+          <attribute name="foreground" value="#24241f1f3131"/>
+        </attributes>
+      </object>
+      <packing>
+        <property name="x">325</property>
+        <property name="y">75</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel">
+        <property name="width-request">78</property>
+        <property name="height-request">29</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="label" translatable="yes">Camera</property>
+        <attributes>
+          <attribute name="font-desc" value="Sans 14"/>
+          <attribute name="foreground" value="#24241f1f3131"/>
+        </attributes>
+      </object>
+      <packing>
+        <property name="x">660</property>
+        <property name="y">697</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel">
+        <property name="width-request">70</property>
+        <property name="height-request">29</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="label" translatable="yes">Gallery</property>
+        <attributes>
+          <attribute name="font-desc" value="Sans 14"/>
+          <attribute name="foreground" value="#ffffffffffff"/>
+        </attributes>
+      </object>
+      <packing>
+        <property name="x">465</property>
+        <property name="y">498</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel">
+        <property name="width-request">125</property>
+        <property name="height-request">29</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="label" translatable="yes">Music Player</property>
+        <attributes>
+          <attribute name="font-desc" value="Sans 14"/>
+          <attribute name="foreground" value="#ffffffffffff"/>
+        </attributes>
+      </object>
+      <packing>
+        <property name="x">239</property>
+        <property name="y">498</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel">
+        <property name="width-request">89</property>
+        <property name="height-request">29</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="label" translatable="yes">Calendar</property>
+        <attributes>
+          <attribute name="font-desc" value="Sans 14"/>
+          <attribute name="foreground" value="#24241f1f3131"/>
+        </attributes>
+      </object>
+      <packing>
+        <property name="x">257</property>
+        <property name="y">697</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel">
+        <property name="width-request">121</property>
+        <property name="height-request">29</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="label" translatable="yes">Alarm Clock</property>
+        <attributes>
+          <attribute name="font-desc" value="Sans 14"/>
+          <attribute name="foreground" value="#ffffffffffff"/>
+        </attributes>
+      </object>
+      <packing>
+        <property name="x">440</property>
+        <property name="y">697</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel">
+        <property name="width-request">101</property>
+        <property name="height-request">29</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="label" translatable="yes">Calculator</property>
+        <attributes>
+          <attribute name="font-desc" value="Sans 14"/>
+          <attribute name="foreground" value="#ffffffffffff"/>
+        </attributes>
+      </object>
+      <packing>
+        <property name="x">649</property>
+        <property name="y">498</property>
+      </packing>
+    </child>
+  </object>
+  <object class="GtkFixed" id="music_files_fixed">
+    <property name="width-request">1000</property>
+    <property name="height-request">800</property>
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <property name="has-tooltip">True</property>
+    <child>
+      <object class="GtkOverlay">
+        <property name="width-request">100</property>
+        <property name="height-request">80</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <child>
+          <object class="GtkImage" id="gallery_menu_background2">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="stock">gtk-missing-image</property>
+          </object>
+          <packing>
+            <property name="index">-1</property>
+          </packing>
+        </child>
+      </object>
+    </child>
+    <child>
+      <object class="GtkButton" id="music_files_back_button">
+        <property name="label" translatable="yes">Back</property>
+        <property name="width-request">50</property>
+        <property name="height-request">34</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_music_files_back_button_clicked" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">20</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="music_files_home_button">
+        <property name="width-request">34</property>
+        <property name="height-request">34</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_music_files_home_button_clicked" swapped="no"/>
+        <child>
+          <object class="GtkImage">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="stock">gtk-home</property>
+          </object>
+        </child>
+      </object>
+      <packing>
+        <property name="x">100</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel" id="no_of_music_files_label">
+        <property name="width-request">135</property>
+        <property name="height-request">34</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="label" translatable="yes">x music files</property>
+        <attributes>
+          <attribute name="font-desc" value="Sans 14"/>
+          <attribute name="foreground" value="#000000000000"/>
+        </attributes>
+      </object>
+      <packing>
+        <property name="x">839</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+  </object>
+  <object class="GtkScrolledWindow" id="music_files_scrolled_window">
+    <property name="visible">True</property>
+    <property name="can-focus">True</property>
+    <property name="shadow-type">in</property>
+    <child>
+      <placeholder/>
+    </child>
+  </object>
+  <object class="GtkFixed" id="music_menu_fixed">
+    <property name="width-request">1000</property>
+    <property name="height-request">800</property>
+    <property name="visible">True</property>
+    <property name="can-focus">False</property>
+    <property name="has-tooltip">True</property>
+    <child>
+      <object class="GtkOverlay">
+        <property name="width-request">100</property>
+        <property name="height-request">80</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <child>
+          <object class="GtkImage" id="gallery_menu_background1">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="stock">gtk-missing-image</property>
+          </object>
+          <packing>
+            <property name="index">-1</property>
+          </packing>
+        </child>
+      </object>
+    </child>
+    <child>
+      <object class="GtkButton" id="music_menu_back_button">
+        <property name="label" translatable="yes">Back</property>
+        <property name="width-request">50</property>
+        <property name="height-request">34</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_music_menu_back_button_clicked" swapped="no"/>
+      </object>
+      <packing>
+        <property name="x">20</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkButton" id="music_menu_home_button">
+        <property name="width-request">34</property>
+        <property name="height-request">34</property>
+        <property name="visible">True</property>
+        <property name="can-focus">True</property>
+        <property name="receives-default">True</property>
+        <signal name="clicked" handler="on_music_menu_home_button_clicked" swapped="no"/>
+        <child>
+          <object class="GtkImage">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="stock">gtk-home</property>
+          </object>
+        </child>
+      </object>
+      <packing>
+        <property name="x">100</property>
+        <property name="y">10</property>
+      </packing>
+    </child>
+    <child>
+      <!-- n-columns=3 n-rows=3 -->
+      <object class="GtkGrid" id="music_menu_grid">
+        <property name="width-request">100</property>
+        <property name="height-request">80</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="row-spacing">50</property>
+        <property name="column-spacing">50</property>
+        <child>
+          <object class="GtkButton" id="music_menu_button1">
+            <property name="width-request">250</property>
+            <property name="height-request">250</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="on_music_menu_button1_clicked" swapped="no"/>
+            <child>
+              <object class="GtkImage" id="music_folder_icon1">
+                <property name="width-request">200</property>
+                <property name="height-request">250</property>
+                <property name="visible">True</property>
+                <property name="can-focus">False</property>
+                <property name="pixel-size">0</property>
+                <property name="icon-name">folder</property>
+              </object>
+            </child>
+          </object>
+          <packing>
+            <property name="left-attach">0</property>
+            <property name="top-attach">0</property>
+          </packing>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+        <child>
+          <placeholder/>
+        </child>
+      </object>
+      <packing>
+        <property name="x">100</property>
+        <property name="y">100</property>
+      </packing>
+    </child>
+    <child>
+      <object class="GtkLabel">
+        <property name="width-request">57</property>
+        <property name="height-request">80</property>
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <property name="label" translatable="yes">Music</property>
+        <attributes>
+          <attribute name="font-desc" value="Sans 14"/>
+          <attribute name="foreground" value="#24241f1f3131"/>
+        </attributes>
+      </object>
+      <packing>
+        <property name="x">196</property>
+        <property name="y">279</property>
+      </packing>
+    </child>
+  </object>
+  <object class="GtkScrolledWindow" id="music_menu_scrolled_window">
+    <property name="visible">True</property>
+    <property name="can-focus">True</property>
+    <property name="shadow-type">in</property>
+    <child>
+      <placeholder/>
+    </child>
+  </object>
+  <object class="GtkAdjustment" id="music_player_slider_adjustment1">
+    <property name="upper">1</property>
+    <property name="step-increment">1e-08</property>
+  </object>
+  <object class="GtkWindow" id="music_player_window">
+    <property name="width-request">450</property>
+    <property name="height-request">450</property>
+    <property name="can-focus">False</property>
+    <child>
+      <object class="GtkFixed" id="music_player_fixed">
+        <property name="visible">True</property>
+        <property name="can-focus">False</property>
+        <child>
+          <object class="GtkImage">
+            <property name="visible">True</property>
+            <property name="can-focus">False</property>
+            <property name="pixel-size">210</property>
+            <property name="icon-name">audio-x-generic</property>
+            <property name="icon_size">6</property>
+          </object>
+          <packing>
+            <property name="x">120</property>
+            <property name="y">60</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkScale" id="music_player_slider">
+            <property name="width-request">400</property>
+            <property name="height-request">80</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="has-focus">True</property>
+            <property name="adjustment">music_player_slider_adjustment1</property>
+            <property name="show-fill-level">True</property>
+            <property name="fill-level">1</property>
+            <property name="round-digits">8</property>
+            <property name="digits">8</property>
+            <property name="draw-value">False</property>
+            <property name="value-pos">left</property>
+            <signal name="value-changed" handler="on_slider_changed" swapped="no"/>
+          </object>
+          <packing>
+            <property name="x">25</property>
+            <property name="y">300</property>
+          </packing>
+        </child>
+        <child>
+          <object class="GtkButton" id="music_player_play_pause_button">
+            <property name="label" translatable="yes">Pause</property>
+            <property name="width-request">100</property>
+            <property name="height-request">80</property>
+            <property name="visible">True</property>
+            <property name="can-focus">True</property>
+            <property name="receives-default">True</property>
+            <signal name="clicked" handler="play_pause_clicked" swapped="no"/>
+          </object>
+          <packing>
+            <property name="x">192</property>
+            <property name="y">381</property>
+          </packing>
+        </child>
+      </object>
+    </child>
+  </object>
+</interface>

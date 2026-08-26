@@ -1,0 +1,22 @@
+# Compiled binary
+explorer
+explorer.exe
+*.o
+*.out
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated calendar notes (user data)
+*.notes.txt
+notes/
+
+# SDL / GTK generated cache
+.cache/
